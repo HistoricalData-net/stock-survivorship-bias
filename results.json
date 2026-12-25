@@ -1,0 +1,69 @@
+{
+  "source": "https://historicaldata.net/file/stocks_sample_2022H2.zip",
+  "sha256": "b4510d3ebdd93de0b082890ecdd24f438e21b952979762ee9f96ee6c62e8736f",
+  "field": "adj_close",
+  "initial_weighting": "equal capital, buy and hold",
+  "calendar_reference": "SPY",
+  "original_members": [
+    "KO",
+    "TSLA",
+    "TWTR"
+  ],
+  "screen_date": "2022-12-30",
+  "screened_members": [
+    "KO",
+    "TSLA"
+  ],
+  "observations_by_symbol": {
+    "KO": 127,
+    "TSLA": 127,
+    "TWTR": 83,
+    "SPY": 127
+  },
+  "last_shared_session": "2022-10-27",
+  "shared_sessions": 83,
+  "close_to_close_intervals": 82,
+  "delisting_date_from_filename": "2022-10-31",
+  "primary": {
+    "start": "2022-07-01",
+    "end": "2022-10-27",
+    "original_pct": 10.883383,
+    "screened_pct": -3.907726,
+    "screened_minus_original_pp": -14.79111
+  },
+  "first_session_of_each_month": [
+    {
+      "start": "2022-07-01",
+      "end": "2022-10-27",
+      "original_pct": 10.883383,
+      "screened_pct": -3.907726,
+      "screened_minus_original_pp": -14.79111
+    },
+    {
+      "start": "2022-08-01",
+      "end": "2022-10-27",
+      "original_pct": -0.005316,
+      "screened_pct": -15.671951,
+      "screened_minus_original_pp": -15.666635
+    },
+    {
+      "start": "2022-09-01",
+      "end": "2022-10-27",
+      "original_pct": 5.658817,
+      "screened_pct": -11.035338,
+      "screened_minus_original_pp": -16.694154
+    },
+    {
+      "start": "2022-10-03",
+      "end": "2022-10-27",
+      "original_pct": 8.058993,
+      "screened_pct": -1.028577,
+      "screened_minus_original_pp": -9.08757
+    }
+  ],
+  "omit_one_minus_original_pp": {
+    "KO": 8.871272,
+    "TSLA": 5.919838,
+    "TWTR": -14.79111
+  }
+}

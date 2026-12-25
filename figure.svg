@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="550" viewBox="0 0 980 550" role="img" aria-labelledby="t d">
+<title id="t">What changes when the backtest drops TWTR?</title><desc id="d">Equal initial weights. Same end date. Four overlapping holding periods.</desc>
+<rect width="980" height="550" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="39" font-size="15" text-anchor="start" font-weight="700" fill="#12649d">HISTORICALDATA.NET    /    STOCK RESEARCH</text>
+<text x="944" y="39" font-size="15" text-anchor="end" font-weight="700" fill="#4f6678">2022 CASE STUDY</text>
+<text x="36" y="86" font-size="32" text-anchor="start" font-weight="700" fill="#102b47">What changes when the backtest drops TWTR?</text>
+<text x="36" y="118" font-size="18" text-anchor="start" font-weight="400" fill="#4f6678">Buy-and-hold returns through October 27  ·  Equal weights at each start  ·  Adjusted closes</text>
+<circle cx="43" cy="155" r="7" fill="#12649d"/>
+<text x="60" y="161" font-size="17" text-anchor="start" font-weight="700" fill="#12649d">Original basket  /  KO, TSLA, TWTR</text>
+<rect x="418.5" y="148.5" width="13" height="13" fill="#bc4b22"/>
+<text x="442" y="161" font-size="17" text-anchor="start" font-weight="700" fill="#bc4b22">December 30 screen  /  KO, TSLA</text>
+<path d="M36 181 L944 181" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="211" font-size="16" text-anchor="start" font-weight="700" fill="#4f6678">Start</text>
+<text x="708" y="211" font-size="16" text-anchor="end" font-weight="700" fill="#12649d">Original</text>
+<text x="816" y="211" font-size="16" text-anchor="end" font-weight="700" fill="#bc4b22">Screened</text>
+<text x="944" y="211" font-size="16" text-anchor="end" font-weight="700" fill="#102b47">Gap (pp)</text>
+<text x="165" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">−15%</text>
+<path d="M165 222 L165 449" stroke="#d9e3ea" stroke-width="1"/>
+<text x="245" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">−10%</text>
+<path d="M245 222 L245 449" stroke="#d9e3ea" stroke-width="1"/>
+<text x="325" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">−5%</text>
+<path d="M325 222 L325 449" stroke="#d9e3ea" stroke-width="1"/>
+<text x="405" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0%</text>
+<path d="M405 222 L405 449" stroke="#4f6678" stroke-width="1.5"/>
+<text x="485" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">5%</text>
+<path d="M485 222 L485 449" stroke="#d9e3ea" stroke-width="1"/>
+<text x="565" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">10%</text>
+<path d="M565 222 L565 449" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="256" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">Jul 1</text>
+<path d="M579.13 250 L342.48 250" stroke="#a5b8c7" stroke-width="4"/>
+<circle cx="579.13" cy="250" r="7" fill="#12649d"/>
+<rect x="335.98" y="243.5" width="13" height="13" fill="#bc4b22"/>
+<text x="708" y="256" font-size="17" text-anchor="end" font-weight="700" fill="#12649d">+10.88%</text>
+<text x="816" y="256" font-size="17" text-anchor="end" font-weight="700" fill="#bc4b22">−3.91%</text>
+<text x="944" y="256" font-size="18" text-anchor="end" font-weight="700" fill="#102b47">−14.79</text>
+<text x="36" y="313" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">Aug 1</text>
+<path d="M404.91 307 L154.25 307" stroke="#a5b8c7" stroke-width="4"/>
+<circle cx="404.91" cy="307" r="7" fill="#12649d"/>
+<rect x="147.75" y="300.5" width="13" height="13" fill="#bc4b22"/>
+<text x="708" y="313" font-size="17" text-anchor="end" font-weight="700" fill="#12649d">−0.01%</text>
+<text x="816" y="313" font-size="17" text-anchor="end" font-weight="700" fill="#bc4b22">−15.67%</text>
+<text x="944" y="313" font-size="18" text-anchor="end" font-weight="700" fill="#102b47">−15.67</text>
+<text x="36" y="370" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">Sep 1</text>
+<path d="M495.54 364 L228.43 364" stroke="#a5b8c7" stroke-width="4"/>
+<circle cx="495.54" cy="364" r="7" fill="#12649d"/>
+<rect x="221.93" y="357.5" width="13" height="13" fill="#bc4b22"/>
+<text x="708" y="370" font-size="17" text-anchor="end" font-weight="700" fill="#12649d">+5.66%</text>
+<text x="816" y="370" font-size="17" text-anchor="end" font-weight="700" fill="#bc4b22">−11.04%</text>
+<text x="944" y="370" font-size="18" text-anchor="end" font-weight="700" fill="#102b47">−16.69</text>
+<text x="36" y="427" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">Oct 3</text>
+<path d="M533.94 421 L388.54 421" stroke="#a5b8c7" stroke-width="4"/>
+<circle cx="533.94" cy="421" r="7" fill="#12649d"/>
+<rect x="382.04" y="414.5" width="13" height="13" fill="#bc4b22"/>
+<text x="708" y="427" font-size="17" text-anchor="end" font-weight="700" fill="#12649d">+8.06%</text>
+<text x="816" y="427" font-size="17" text-anchor="end" font-weight="700" fill="#bc4b22">−1.03%</text>
+<text x="944" y="427" font-size="18" text-anchor="end" font-weight="700" fill="#102b47">−9.09</text>
+<path d="M36 469 L944 469" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="501" font-size="17" text-anchor="start" font-weight="400" fill="#102b47">Gap = screened return minus original return, in percentage points. The four windows overlap.</text>
+<text x="36" y="529" font-size="15" text-anchor="start" font-weight="400" fill="#4f6678">Source: HistoricalData.net free stock sample  /  Only the membership rule changes within each row.</text>
+</g>
+</svg>
