@@ -1,6 +1,6 @@
 # Cite this release
 
-HistoricalData.net (2026). *Stock survivorship bias in a three-stock backtest with TWTR, July to October 2022* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0).
+HistoricalData.net (2026). *Stock survivorship bias in a three-stock backtest with TWTR, July to October 2022* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0). [DOI 10.5281/zenodo.25645699](https://doi.org/10.5281/zenodo.25645699).
 
 [Download BibTeX](citation.bib) · [Citation File Format](CITATION.cff) · [Versioned source](https://github.com/HistoricalData-net/stock-survivorship-bias/tree/v1.1.0)
 
@@ -12,6 +12,7 @@ HistoricalData.net (2026). *Stock survivorship bias in a three-stock backtest wi
   month = dec,
   howpublished = {GitHub software release},
   note = {Version 1.1.0},
+  doi = {10.5281/zenodo.25645699},
   url = {https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0}
 }
 ```

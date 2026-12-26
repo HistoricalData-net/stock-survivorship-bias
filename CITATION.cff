@@ -10,5 +10,6 @@ url: https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/
 abstract: Compare a three-stock portfolio with a retrospective membership screen. A standalone notebook separates the selection
   effect from exit assumptions.
 version: 1.1.0
+doi: 10.5281/zenodo.25645699
 date-released: 2026-12-26
 license: MIT

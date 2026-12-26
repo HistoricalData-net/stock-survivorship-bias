@@ -4,7 +4,7 @@ A three-stock basket returned **+10.88%** from July 1 to October 27, 2022. Filte
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HistoricalData-net/stock-survivorship-bias/blob/v1.1.0/survivorship.ipynb) [Measure survivorship bias in a US stock backtest](survivorship.ipynb). Choose **Runtime → Run all**. The notebook reads the free samples directly. No local installation or data API key is required.
 
-[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0)
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0) · [DOI 10.5281/zenodo.25645699](https://doi.org/10.5281/zenodo.25645699)
 
 [Move the screen date in Jupyter](explore.ipynb) · [Download the free stock ZIP](https://historicaldata.net/file/stocks_sample_2022H2.zip) · [Results in JSON](results.json) · [Reproduce the study](#reproduce-the-study)
 
