@@ -2,6 +2,10 @@
 
 A three-stock basket returned **+10.88%** from July 1 to October 27, 2022. Filtering that same starting list to stocks still observed on December 30 gave **−3.91%**. The later screen removed TWTR and lowered the measured return by **14.79 percentage points**.
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HistoricalData-net/stock-survivorship-bias/blob/v1.1.0/survivorship.ipynb) [Measure survivorship bias in a US stock backtest](survivorship.ipynb). Choose **Runtime → Run all**. The notebook reads the free samples directly. No local installation or data API key is required.
+
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0)
+
 [Move the screen date in Jupyter](explore.ipynb) · [Download the free stock ZIP](https://historicaldata.net/file/stocks_sample_2022H2.zip) · [Results in JSON](results.json) · [Reproduce the study](#reproduce-the-study)
 
 ![Four overlapping windows ending October 27. In each window the later membership screen lowers the measured basket return.](figure.svg)

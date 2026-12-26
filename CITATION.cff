@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this study and credit HistoricalData.net as the data source."
+message: Please cite the software version and credit the data source separately.
 type: software
-title: "Stock survivorship bias in a three-stock backtest with TWTR, July–October 2022"
+title: Stock survivorship bias in a three-stock backtest with TWTR, July to October 2022
 authors:
-  - name: "HistoricalData.net"
-    website: "https://historicaldata.net/"
-repository-code: "https://github.com/HistoricalData-net/stock-survivorship-bias"
-version: "1.0.0"
-date-released: 2026-12-25
+- name: HistoricalData.net
+  website: https://historicaldata.net/
+repository-code: https://github.com/HistoricalData-net/stock-survivorship-bias
+url: https://github.com/HistoricalData-net/stock-survivorship-bias/releases/tag/v1.1.0
+abstract: Compare a three-stock portfolio with a retrospective membership screen. A standalone notebook separates the selection
+  effect from exit assumptions.
+version: 1.1.0
+date-released: 2026-12-26
 license: MIT
